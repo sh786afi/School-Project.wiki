@@ -1,6 +1,6 @@
 # SchoolDB
 ### Class
-* classId `(Numbers)`
+* classId `(ObjectId)`
 * NameOf Class `(Strings)`
 * Capacity of Student `(Number)`
   
