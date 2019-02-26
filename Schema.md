@@ -3,14 +3,15 @@
 * classId `(Numbers)`
 * NameOf Class `(Strings)`
 * Capacity of Student `(Number)`
-* No. of Students `(Number)`
-* SubjectId    `(eg:- 1,2,3,4,5 Numbers)`  
+  
 ### Students
 * studentId `(ObjectId)`
 * StudentName `(String)`
 * rollNumber `(Number)`
-* classId `(Numbers)`
+* classId `(ObjectId)`
+* DOB `(Date)`
 ### Subjects
+* SubjectId `(ObjectId)`
 * subjectName `(String)`
-* subjectId `(Number)`
-* classId `(Numbers)`
+* classId `(ObjectId)`
+
